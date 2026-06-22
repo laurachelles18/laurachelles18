@@ -1,16 +1,17 @@
-## Hi there 👋
+### Olá, Laura Chelles aqui! 👨‍💻
 
-<!--
-**laurachelles18/laurachelles18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante de desenvolvimento Kotlin para Android e apaixonada por tecnologia.
+### 👀 Estou a procura de uma vaga no momento 👀
 
-Here are some ideas to get you started:
+## ⚡ Minhas Habilidades
+- Desenvolvimento FrondEnd (HTML,CSS e JavaScript)
+- Arquiteturas MVC
+- Desenvolvimento BackEnd (Java e Thymeleaf
+- APis
+- Git e GitHub
+- MySQL e SQL
+- Gestão de Projetos com Scrum
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📫 Entre em contato
+[![LinkedIn]()
+[![Instagram]()
